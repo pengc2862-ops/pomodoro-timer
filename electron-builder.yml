@@ -1,0 +1,20 @@
+appId: com.pomodoro.timer
+productName: Pomodoro Timer
+directories:
+  output: dist
+  buildResources: src/renderer/assets
+files:
+  - src/**/*
+  - package.json
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: portable
+      arch: [x64]
+  icon: src/renderer/assets/icon.png
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
